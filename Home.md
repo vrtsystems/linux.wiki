@@ -48,9 +48,9 @@ PC of the late 90s, they are still quite useful.
 All TS-7670 boards feature dual MicroSD sockets.  Revision C and D boards also
 feature on-board eMMC flash.
 
-* `/dev/mmcblk0` is CN4
+* `/dev/mmcblk0` is CN3
 * `/dev/mmcblk1` is on-board eMMC on rev C and D boards
-* `/dev/mmcblk2` is CN3
+* `/dev/mmcblk2` is CN4
 
 ### USB 2.0
 
