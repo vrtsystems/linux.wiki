@@ -139,6 +139,20 @@ of the UARTs (`/dev/ttyAP4`)
 
 ## Not supported
 
+### Doublestore
+
+This is, for want of better terminology, a form of mirror-RAID tweaked for
+MicroSD cards.  On official TS images, this is presented to the kernel by way
+of a network block device from a userspace application.
+
+No effort has been made to test or support Doublestore.
+
+An alternative option is to use the built-in RAID features in the Linux
+kernel which include:
+* [MDRAID](https://www.thomas-krenn.com/en/wiki/Linux_Software_RAID)
+* [DeviceMapper](https://en.wikipedia.org/wiki/Device_mapper)
+* [BTRFS RAID](https://btrfs.wiki.kernel.org/index.php/Using_Btrfs_with_Multiple_Devices)
+
 # Where do I get an OS to run with this kernel?
 
 There's a few options.  Specifically, you want to look for distributions that
